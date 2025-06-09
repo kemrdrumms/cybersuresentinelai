@@ -1,0 +1,829 @@
+/* 
+ * CyberSentinel AI - Signup Page Stylesheet
+ * Cybersecurity LLM SaaS Platform
+ */
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main container */
+.signup-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 2rem;
+    background-color: #f8fafc;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 100%;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    margin: 0 auto;
+}
+
+/* Header styles */
+.signup-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.signup-header h1 {
+    font-size: 2rem;
+    color: #1a1f36;
+    margin-bottom: 0.5rem;
+}
+
+.signup-header p {
+    color: #4a5568;
+}
+
+/* Plans grid */
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.plan-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.plan-card.featured {
+    border-color: #3498db;
+}
+
+/* Form styles */
+.signup-form {
+    max-width: 400px;
+    margin: 2rem auto;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 0.75rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .plans-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .signup-section {
+        padding: 1rem;
+    }
+    
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Signup Page Specific Styles ===== */
+.signup-section {
+    padding: 160px 0 80px;
+    background-color: var(--background-color);
+}
+
+.signup-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Signup Form Styles */
+.signup-content {
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 40px;
+}
+
+.signup-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.signup-header h1 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.signup-header p {
+    color: var(--light-text);
+}
+
+.signup-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--light-gray);
+    margin-bottom: 30px;
+}
+
+.signup-tab {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    background: none;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--light-text);
+    cursor: pointer;
+    transition: var(--transition);
+    border-bottom: 3px solid transparent;
+}
+
+.signup-tab:hover {
+    color: var(--secondary-color);
+}
+
+.signup-tab.active {
+    color: var(--secondary-color);
+    border-bottom-color: var(--secondary-color);
+}
+
+.signup-form {
+    display: none;
+}
+
+.signup-form.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--medium-gray);
+    border-radius: var(--border-radius);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.form-group input.invalid,
+.form-group select.invalid {
+    border-color: var(--danger-color);
+}
+
+.error-message {
+    color: var(--danger-color);
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.password-input {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--light-text);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.password-strength {
+    margin-top: 10px;
+}
+
+.strength-meter {
+    height: 5px;
+    background-color: var(--light-gray);
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.strength-meter-fill {
+    height: 100%;
+    border-radius: 5px;
+    transition: var(--transition);
+}
+
+.strength-meter-fill[data-strength="0"] {
+    width: 25%;
+    background-color: var(--danger-color);
+}
+
+.strength-meter-fill[data-strength="1"] {
+    width: 50%;
+    background-color: var(--warning-color);
+}
+
+.strength-meter-fill[data-strength="2"] {
+    width: 75%;
+    background-color: var(--info-color);
+}
+
+.strength-meter-fill[data-strength="3"] {
+    width: 100%;
+    background-color: var(--success-color);
+}
+
+.strength-text {
+    font-size: 0.85rem;
+    color: var(--light-text);
+}
+
+.strength-text span {
+    font-weight: 600;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    margin-top: 3px;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-top: 5px;
+}
+
+.forgot-password a {
+    font-size: 0.85rem;
+    color: var(--secondary-color);
+}
+
+.social-signup {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.social-signup p {
+    color: var(--light-text);
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.social-signup p::before,
+.social-signup p::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 30%;
+    height: 1px;
+    background-color: var(--light-gray);
+}
+
+.social-signup p::before {
+    left: 0;
+}
+
+.social-signup p::after {
+    right: 0;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--light-gray);
+    background-color: var(--white);
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+}
+
+.social-btn i {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.social-btn.google {
+    color: #DB4437;
+}
+
+.social-btn.github {
+    color: #333;
+}
+
+.social-btn:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: var(--box-shadow);
+}
+
+/* Signup Benefits Styles */
+.signup-benefits {
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 40px;
+}
+
+.benefits-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.benefits-header h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.benefits-header p {
+    color: var(--light-text);
+}
+
+.benefits-list {
+    margin-bottom: 40px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.benefit-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(52, 152, 219, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.benefit-content h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: var(--primary-color);
+}
+
+.benefit-content p {
+    color: var(--light-text);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.testimonial-highlight {
+    background-color: #f8f9fa;
+    border-radius: var(--border-radius);
+    padding: 25px;
+    border-left: 4px solid var(--secondary-color);
+}
+
+.testimonial-highlight .testimonial-content {
+    margin-bottom: 15px;
+}
+
+.testimonial-highlight .testimonial-content p {
+    font-style: italic;
+    color: var(--text-color);
+    margin-bottom: 0;
+}
+
+.testimonial-highlight .testimonial-author {
+    display: flex;
+    align-items: center;
+}
+
+.testimonial-highlight .author-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 15px;
+}
+
+.testimonial-highlight .author-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-highlight .author-info h4 {
+    margin-bottom: 0;
+    font-size: 1rem;
+    color: var(--primary-color);
+}
+
+.testimonial-highlight .author-info p {
+    font-size: 0.85rem;
+    color: var(--light-text);
+    margin-bottom: 0;
+}
+
+/* Security Assurance Section */
+.security-assurance {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.assurance-content h2 {
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.assurance-content p {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 30px;
+}
+
+.assurance-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.assurance-item {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.assurance-item i {
+    margin-right: 10px;
+    color: var(--secondary-color);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .signup-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .signup-benefits {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .signup-section {
+        padding: 120px 0 60px;
+    }
+    
+    .signup-content,
+    .signup-benefits {
+        padding: 30px;
+    }
+    
+    .social-buttons {
+        flex-direction: column;
+    }
+    
+    .assurance-items {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .signup-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .signup-tab {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+}
+
+.signup-page {
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.signup-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+}
+
+.signup-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.signup-content h1 {
+    font-size: 32px;
+    color: #1a1f36;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #4a5568;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.plan-card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    position: relative;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.plan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+.plan-card.featured {
+    border: 2px solid #3498db;
+}
+
+.plan-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #3498db;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.plan-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.plan-header h3 {
+    font-size: 24px;
+    color: #1a1f36;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 36px;
+    color: #1a1f36;
+    font-weight: 600;
+}
+
+.price .period {
+    font-size: 16px;
+    color: #4a5568;
+    font-weight: normal;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    flex-grow: 1;
+}
+
+.plan-features li {
+    padding: 12px 0;
+    color: #4a5568;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.plan-features i {
+    color: #3498db;
+}
+
+.select-plan {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    background: transparent;
+    color: #3498db;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 44px;
+    padding: 12px 20px;
+}
+
+.select-plan:hover {
+    background: #3498db;
+    color: white;
+}
+
+.signup-form {
+    max-width: 400px;
+    width: 100%;
+    margin: 40px auto;
+    text-align: left;
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.signup-form h2 {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #1a1f36;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.password-input {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #4a5568;
+    cursor: pointer;
+}
+
+.terms {
+    text-align: center;
+    font-size: 14px;
+    color: #4a5568;
+    margin-top: 20px;
+}
+
+.terms a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+/* Add responsive breakpoints */
+@media (max-width: 992px) {
+    .plans-grid {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .signup-page {
+        padding: 20px 10px;
+    }
+
+    .signup-content h1 {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .plan-card {
+        padding: 24px;
+    }
+
+    .plan-header h3 {
+        font-size: 20px;
+    }
+
+    .price {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .signup-content h1 {
+        font-size: 24px;
+    }
+
+    .plan-card {
+        padding: 20px;
+    }
+
+    .signup-form {
+        padding: 24px;
+    }
+}

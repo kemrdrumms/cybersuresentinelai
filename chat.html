@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Security Assistant</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Add Chart.js for visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="chat-page">
+    <div class="chat-container">
+        <!-- Sidebar -->
+        <aside class="chat-sidebar">
+            <div class="sidebar-header">
+                <h2>AI Assistant</h2>
+            </div>
+            
+            <div class="assistant-selector">
+                <button class="assistant-button active" data-assistant="security">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Security</span>
+                </button>
+                <button class="assistant-button" data-assistant="compliance">
+                    <i class="fas fa-book-shield"></i>
+                    <span>Compliance</span>
+                </button>
+            </div>
+
+            <div class="chat-history">
+                <h3>Recent Chats</h3>
+                <div class="history-list">
+                    <!-- Chat history items will be added here -->
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <button class="new-chat-button">
+                    <i class="fas fa-plus"></i>
+                    New Chat
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="header-left">
+                    <h3 id="current-assistant">Security Assistant</h3>
+                    <span class="status-indicator online">Online</span>
+                </div>
+                <div class="header-actions">
+                    <button class="action-button" title="Export Chat">
+                        <i class="fas fa-download"></i>
+                    </button>
+                    <button class="action-button" title="Clear Chat">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Visualization Panel -->
+            <div class="visualization-panel">
+                <div class="visualization-header">
+                    <h3>Security Metrics</h3>
+                    <div class="visualization-controls">
+                        <button class="action-button" title="Refresh">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                        <button class="action-button" title="Full Screen">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Featured Visualization -->
+                <div class="featured-visualization">
+                    <img src="images/genimage.png" alt="AI Security Visualization" class="featured-image">
+                </div>
+
+                <div class="visualization-grid">
+                    <div class="metric-card">
+                        <h4>Threat Detection</h4>
+                        <canvas id="threatChart"></canvas>
+                    </div>
+                    <div class="metric-card">
+                        <h4>Security Score</h4>
+                        <canvas id="securityScoreChart"></canvas>
+                    </div>
+                    <div class="metric-card">
+                        <h4>Incident Response</h4>
+                        <canvas id="incidentChart"></canvas>
+                    </div>
+                    <div class="metric-card">
+                        <h4>Compliance Status</h4>
+                        <canvas id="complianceChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="message system">
+                    <div class="message-content">
+                        <p>Hello! I'm your AI security assistant. How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="message-input"
+                        placeholder="Ask about security or compliance..."
+                        rows="1"
+                    ></textarea>
+                    <div class="input-actions">
+                        <button class="action-button" title="Attach File">
+                            <i class="fas fa-paperclip"></i>
+                        </button>
+                        <button class="send-button" title="Send Message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="input-footer">
+                    <span class="input-hint">Press Enter to send, Shift + Enter for new line</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/chat.js"></script>
+    <script src="js/visualizations.js"></script>
+</body>
+</html> 

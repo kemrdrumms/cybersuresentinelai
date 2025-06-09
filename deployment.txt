@@ -1,0 +1,16 @@
+Deployment Instructions:
+
+1. Clone the repository
+2. Ensure all files are in the correct directory structure:
+   - login.html
+   - css/styles.css
+   - images/logo.svg
+
+3. For local testing:
+   - Use a local server (e.g., Live Server VS Code extension)
+   - Open login.html in your browser
+
+4. For production:
+   - Upload files to your web server
+   - Ensure HTTPS is enabled
+   - Update OAuth callback URLs if implementing real OAuth 

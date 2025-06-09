@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CyberSentinel AI</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="admin-dashboard">
+    <div class="admin-header">
+        <h1>Admin Dashboard</h1>
+        <button onclick="logout()" class="btn btn-secondary">Logout</button>
+    </div>
+    
+    <div class="admin-stats">
+        <div class="stat-card">
+            <h3>Total Users</h3>
+            <p class="stat-number">1,234</p>
+        </div>
+        <div class="stat-card">
+            <h3>Active Chats</h3>
+            <p class="stat-number">42</p>
+        </div>
+        <div class="stat-card">
+            <h3>Total Interactions</h3>
+            <p class="stat-number">15,678</p>
+        </div>
+    </div>
+
+    <div class="admin-actions">
+        <h2>Chat Monitoring</h2>
+        <div class="chat-list">
+            <!-- Chat sessions will be loaded here -->
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html> 
